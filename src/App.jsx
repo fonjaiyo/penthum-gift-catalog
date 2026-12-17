@@ -10,7 +10,7 @@ const GIFT_SETS = [
     originalPrice: 890,
     price: 750,
     tag: 'ขายดี',
-    image: 'https://via.placeholder.com/400x400/e8f5e9/1b5e20?text=Gift+Set+A'
+    image: '/kale-chips-gift.jpg'
   },
   {
     id: 'NY02',
